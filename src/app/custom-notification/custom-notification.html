@@ -1,0 +1,7 @@
+<div class="notification" [class]="data.type">
+    <mat-icon>{{ data.icon }}</mat-icon>
+    <div class="message">{{ data.message }}</div>
+    <button mat-icon-button (click)="close()">
+    <mat-icon>close</mat-icon>
+    </button>
+</div>

@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap');
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+.mat-mdc-snack-bar-label{
+    padding: 0px !important;
+    padding-right: 0px !important;
+}
+.mat-mdc-snackbar-surface{
+    padding: 0px !important;
+    padding-right: 0px !important;
+}
+
+.success-snackbar {
+  background: #4CAF50 !important;
+  color: white !important;
+  font-size: 16px;
+  border-left: 6px solid #2E7D32;
+}
+
+/* Notificación de Error */
+.error-snackbar {
+  background: #F44336 !important;
+  color: white !important;
+  font-family: 'Roboto', sans-serif;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(244, 67, 54, 0.3) !important;
+}
+
+/* Icono personalizado (opcional) */
+.mat-snack-bar-container .mat-icon {
+  margin-right: 10px;
+  vertical-align: middle;
+}
